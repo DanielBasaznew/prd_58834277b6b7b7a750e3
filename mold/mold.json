@@ -240,9 +240,9 @@
   "conflicts": [],
   "schema": "vdh.mold/1",
   "product_id": "prd_58834277b6b7b7a750e3",
-  "order_id": "halden-order-1",
+  "order_id": "halden-change-1",
   "run_id": "01a27f5d-881d-70b5-933a-9548d735629e",
-  "order_kind": "new_product",
+  "order_kind": "change",
   "client_name": "Halden Trail",
   "tools": [
     {
@@ -1066,17 +1066,19 @@
       "gemini-3.5-flash-lite",
       "gemini-3.1-flash-lite"
     ],
-    "stop_reason": "sufficient",
-    "rounds": 2,
-    "questions_asked": 10,
+    "stop_reason": "prepared_change",
+    "rounds": 0,
+    "questions_asked": 0,
     "questions_reused": 0,
     "question_budget": 60,
-    "model_calls": 5,
+    "model_calls": 0,
     "cost_known_usd": 0,
     "usage_unknown_calls": 0,
-    "normalizations": []
+    "normalizations": [
+      "carried forward from revision 1 for prepared change order halden-change-1"
+    ]
   },
-  "revision": 1,
-  "parent_revision": null,
-  "created_at": "2026-12-16T15:02:16.752Z"
+  "revision": 2,
+  "parent_revision": 1,
+  "created_at": "2026-12-16T15:08:58.644Z"
 }

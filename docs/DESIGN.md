@@ -1,4 +1,4 @@
-# Design (mold revision 1)
+# Design (mold revision 2)
 
 Written by the harness's analyse stage from the mold. The mold (mold/mold.json) is the source of truth.
 
