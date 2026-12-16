@@ -1,6 +1,6 @@
 # #1 Setup baseline server and delivery handling
 
-- State: open
+- State: closed (by the commit with the trailer "Issue: #1" that changes this line)
 - Order: halden-order-1
 - Run: 01a27f5d-881d-70b5-933a-9548d735629e
 - Requirements: FR-1, NFR-1, SEC-1

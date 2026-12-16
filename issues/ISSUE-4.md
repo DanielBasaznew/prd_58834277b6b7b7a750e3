@@ -1,6 +1,6 @@
 # #4 Integrate safety and human hand-off checks
 
-- State: open
+- State: closed (by the commit with the trailer "Issue: #4" that changes this line)
 - Order: halden-order-1
 - Run: 01a27f5d-881d-70b5-933a-9548d735629e
 - Requirements: R11
